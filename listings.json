@@ -1,41 +1,5 @@
 [
   {
-    "id": 7470,
-    "uuid": "7ace8f48-8572-4e9c-9ae2-8101acca4e81",
-    "address": "480 N Terry Ave Unit 0616, Orlando, FL 32801",
-    "street": "480 N Terry Ave Unit 0616",
-    "city": "Orlando",
-    "rent": "$1,323 - $2,398",
-    "rent_val": 1323,
-    "specs": "Studio, 1 ba, 519 Sq. Ft.",
-    "beds": 0,
-    "baths": 1.0,
-    "sqft": 519,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/c2aa2224-6223-42d1-a22f-4cf3345beb5e/large.jpg",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/7ace8f48-8572-4e9c-9ae2-8101acca4e81",
-    "lat": 28.549462,
-    "lng": -81.3873209,
-    "title": "Spacious Studio Apartment in Downtown Orlando \u2013 The Dali",
-    "description": "Studio, 1 Bath, 519 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. Extra elbow room for a studio, with space to separate sleeping and living areas.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,323 - $2,398 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 12/18/26",
-    "terms": [
-      "Rent: $1,323 - $2,398",
-      "Admin Fee: $250",
-      "Application Fee: $95",
-      "Available 12/18/26"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/c2aa2224-6223-42d1-a22f-4cf3345beb5e/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=7ace8f48-8572-4e9c-9ae2-8101acca4e81&source=Website",
-    "available": "12/18/26",
-    "unit": "0616"
-  },
-  {
     "id": 7459,
     "uuid": "55e9ee87-85de-4400-9533-6688c9f27ab0",
     "address": "480 N Terry Ave Unit 1201, Orlando, FL 32801",
@@ -112,7 +76,7 @@
     "address": "480 N Terry Ave Unit 1322, Orlando, FL 32801",
     "street": "480 N Terry Ave Unit 1322",
     "city": "Orlando",
-    "rent": "$1,799 - $3,329",
+    "rent": "$1,799 - $3,309",
     "rent_val": 1799,
     "specs": "1 bd, 1 ba, 726 Sq. Ft.",
     "beds": 1.0,
@@ -123,9 +87,9 @@
     "lat": 28.549462,
     "lng": -81.3873209,
     "title": "1 Bed 1 Bath Apartment in Creative Village \u2013 The Matisse",
-    "description": "1 Bed, 1 Bath, 726 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. A one-bedroom with room to separate work from rest, plus a private patio or balcony.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,799 - $3,329 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 12/5/26",
+    "description": "1 Bed, 1 Bath, 726 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. A one-bedroom with room to separate work from rest, plus a private patio or balcony.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,799 - $3,309 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 12/5/26",
     "terms": [
-      "Rent: $1,799 - $3,329",
+      "Rent: $1,799 - $3,309",
       "Admin Fee: $250",
       "Application Fee: $95",
       "Available 12/5/26"
