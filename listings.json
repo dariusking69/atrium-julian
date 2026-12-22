@@ -1,5 +1,41 @@
 [
   {
+    "id": 7628,
+    "uuid": "df9302ec-594f-430e-ad48-466f3c00f568",
+    "address": "480 N Terry Ave Unit 1130, Orlando, FL 32801",
+    "street": "480 N Terry Ave Unit 1130",
+    "city": "Orlando",
+    "rent": "$1,889 - $3,231",
+    "rent_val": 1889,
+    "specs": "1 bd, 1 ba, 726 Sq. Ft.",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 726,
+    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/9e41ca52-ed54-4a70-8d16-5478744a0f1e/large.jpg",
+    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/df9302ec-594f-430e-ad48-466f3c00f568",
+    "lat": 28.549462,
+    "lng": -81.3873209,
+    "title": "1 Bed 1 Bath Apartment in Creative Village \u2013 The Matisse",
+    "description": "1 Bed, 1 Bath, 726 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. A one-bedroom with room to separate work from rest, plus a private patio or balcony.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,889 - $3,231 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 1/28/27",
+    "terms": [
+      "Rent: $1,889 - $3,231",
+      "Admin Fee: $250",
+      "Application Fee: $95",
+      "Available 1/28/27"
+    ],
+    "pets": [
+      "Cats allowed",
+      "Dogs allowed"
+    ],
+    "photos": [
+      "https://images.cdn.appfolio.com/atriummanagement/images/9e41ca52-ed54-4a70-8d16-5478744a0f1e/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png"
+    ],
+    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=df9302ec-594f-430e-ad48-466f3c00f568&source=Website",
+    "available": "1/28/27",
+    "unit": "1130"
+  },
+  {
     "id": 7625,
     "uuid": "2847b514-abbc-4a90-ac4d-0e939cc89c41",
     "address": "480 N Terry Ave Unit 1415, Orlando, FL 32801",
@@ -34,42 +70,6 @@
     "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=2847b514-abbc-4a90-ac4d-0e939cc89c41&source=Website",
     "available": "2/18/27",
     "unit": "1415"
-  },
-  {
-    "id": 7616,
-    "uuid": "b923e8e8-1651-4cc9-bb2b-fa20e58ad56c",
-    "address": "480 N Terry Ave Unit 1315, Orlando, FL 32801",
-    "street": "480 N Terry Ave Unit 1315",
-    "city": "Orlando",
-    "rent": "$1,349 - $2,468",
-    "rent_val": 1349,
-    "specs": "Studio, 1 ba, 414 Sq. Ft.",
-    "beds": 0,
-    "baths": 1.0,
-    "sqft": 414,
-    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/83930c78-0763-4fe0-aac7-21268a35a106/large.jpg",
-    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/b923e8e8-1651-4cc9-bb2b-fa20e58ad56c",
-    "lat": 28.549462,
-    "lng": -81.3873209,
-    "title": "Studio Apartment in Downtown Orlando \u2013 The DaVinci",
-    "description": "Studio, 1 Bath, 414 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. A smart, efficient studio with a full kitchen and private outdoor space, steps from Lake Eola.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\r\n\r\nContact consent: By requesting a showing or sending an inquiry about this home, you agree that Atrium Management and AppFolio, our leasing software, may contact you about this home by text (including automated texts), call, and email, such as showing confirmations, reminders, and a short feedback survey. Texts are optional: reply STOP at any time to opt out, and you can still tour and apply. Reply HELP for help. Msg frequency varies. Msg & data rates may apply.\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,349 - $2,468 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 1/18/27",
-    "terms": [
-      "Rent: $1,349 - $2,468",
-      "Admin Fee: $250",
-      "Application Fee: $95",
-      "Available 1/18/27"
-    ],
-    "pets": [
-      "Cats allowed",
-      "Dogs allowed"
-    ],
-    "photos": [
-      "https://images.cdn.appfolio.com/atriummanagement/images/83930c78-0763-4fe0-aac7-21268a35a106/large.jpg",
-      "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png"
-    ],
-    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=b923e8e8-1651-4cc9-bb2b-fa20e58ad56c&source=Website",
-    "available": "1/18/27",
-    "unit": "1315"
   },
   {
     "id": 7615,
