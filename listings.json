@@ -1,5 +1,41 @@
 [
   {
+    "id": 7670,
+    "uuid": "83a35f03-30b8-432d-958a-62fea36ed397",
+    "address": "480 N Terry Ave Unit 0323, Orlando, FL 32801",
+    "street": "480 N Terry Ave Unit 0323",
+    "city": "Orlando",
+    "rent": "$1,960",
+    "rent_val": 1960,
+    "specs": "1 bd, 1 ba, 927 Sq. Ft.",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 927,
+    "photo": "https://images.cdn.appfolio.com/atriummanagement/images/c084b8da-55f8-41af-a583-4a2bbc0bcef2/large.jpg",
+    "appfolio_url": "https://atriummanagement.appfolio.com/listings/detail/83a35f03-30b8-432d-958a-62fea36ed397",
+    "lat": 28.549462,
+    "lng": -81.3873209,
+    "title": "Largest 1 Bed Apartment in Downtown Orlando \u2013 The Monet",
+    "description": "1 Bed, 1 Bath, 927 Sq. Ft. apartment at The Julian in Downtown Orlando's Creative Village. The Julian's largest one-bedroom, with an open living and dining layout and a bedroom sized for a retreat.\r\n\r\nApartment Features: Exposed Cement Ceilings, Efficient Modern Appliances, Private Patio/Balcony, Disposal, Dishwasher, Air Conditioning, Microwave\r\n\r\nCommunity Features: Rooftop Pool & Clubhouse, Open Air Fitness Center, The Monroe Restaurant, Secured Access Parking, Pet-Friendly (cats & dogs, up to 75 lbs)\n\n\n\n\n \n \n Rental Terms \n \n Rent: $1,960 \n\n\n\n Admin Fee: $250 \n\n\n Application Fee: $95 \n\n\n\n Available 1/8/27",
+    "terms": [
+      "Rent: $1,960",
+      "Admin Fee: $250",
+      "Application Fee: $95",
+      "Available 1/8/27"
+    ],
+    "pets": [
+      "Cats allowed",
+      "Dogs allowed"
+    ],
+    "photos": [
+      "https://images.cdn.appfolio.com/atriummanagement/images/c084b8da-55f8-41af-a583-4a2bbc0bcef2/large.jpg",
+      "https://images.cdn.appfolio.com/atriummanagement/images/987c274c-3f00-461a-bb4f-80cfe5bacc34/large.png"
+    ],
+    "apply_url": "https://atriummanagement.appfolio.com/listings/rental_applications/new?listable_uid=83a35f03-30b8-432d-958a-62fea36ed397&source=Website",
+    "available": "1/8/27",
+    "unit": "0323"
+  },
+  {
     "id": 7634,
     "uuid": "97c3ffa4-1728-4817-8cbf-559dec48b02d",
     "address": "480 N Terry Ave Unit 0218, Orlando, FL 32801",
